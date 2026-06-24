@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lovely Joy Ballener – Civil Engineer & Construction Estimator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --navy:#1A2F5A;--navy-mid:#2B4A8C;--navy-light:#E8EEF8;
+    --gold:#C8972A;--gold-light:#FBF3E2;
+    --text:#1E2433;--muted:#5A6278;--soft:#8892A4;
+    --bg:#F7F8FC;--white:#FFFFFF;
+    --border:#DDE2EE;
+  }
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.7;min-height:100vh}
+  a{color:inherit;text-decoration:none}
+  .wrapper{max-width:740px;margin:2rem auto;border-radius:16px;overflow:hidden;box-shadow:0 4px 32px rgba(26,47,90,0.10);border:0.5px solid var(--border);background:var(--bg)}
+
+  .hero{background:var(--navy);color:white;padding:3rem 2.5rem 2.5rem;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;top:-60px;right:-60px;width:220px;height:220px;border-radius:50%;background:rgba(200,151,42,0.12)}
+  .hero::after{content:'';position:absolute;bottom:-80px;left:10%;width:160px;height:160px;border-radius:50%;background:rgba(43,74,140,0.35)}
+  .avatar{width:72px;height:72px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:24px;color:white;letter-spacing:1px;margin-bottom:1rem;position:relative;z-index:1}
+  .hero h1{font-family:'DM Serif Display',serif;font-size:2rem;font-weight:400;letter-spacing:0.01em;margin-bottom:0.25rem;position:relative;z-index:1}
+  .gold-badge{background:var(--gold);color:white;border-radius:20px;padding:3px 12px;font-size:11px;font-weight:500;letter-spacing:0.04em;display:inline-block;margin-left:8px;vertical-align:middle}
+  .hero-sub{font-size:13px;color:rgba(255,255,255,0.65);letter-spacing:0.08em;text-transform:uppercase;font-weight:300;margin-bottom:1.25rem;position:relative;z-index:1}
+  .pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:1.5rem;position:relative;z-index:1}
+  .pill{background:rgba(255,255,255,0.1);border:0.5px solid rgba(255,255,255,0.25);border-radius:20px;padding:5px 14px;font-size:12px;color:rgba(255,255,255,0.88);font-weight:300;display:flex;align-items:center;gap:5px}
+  .contact-row{display:flex;flex-wrap:wrap;gap:16px;position:relative;z-index:1}
+  .contact-item{display:flex;align-items:center;gap:6px;font-size:13px;color:rgba(255,255,255,0.75)}
+  .contact-item i{font-size:15px;color:var(--gold)}
+
+  .section{padding:1.75rem 2.5rem;background:var(--white)}
+  .section+.section{border-top:0.5px solid var(--border)}
+  .section-label{font-size:10.5px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+
+  .summary-text{font-size:14.5px;color:var(--muted);line-height:1.8;font-weight:300}
+  .summary-text strong{color:var(--text);font-weight:500}
+
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+  .skill-chip{background:var(--bg);border:0.5px solid var(--border);border-radius:8px;padding:10px 12px;font-size:13px;color:var(--navy);font-weight:400;display:flex;align-items:center;gap:8px}
+  .skill-chip i{color:var(--gold);font-size:15px;flex-shrink:0}
+
+  .exp-card{background:var(--bg);border:0.5px solid var(--border);border-radius:12px;padding:1.25rem 1.25rem 1rem;margin-bottom:12px}
+  .exp-card:last-child{margin-bottom:0}
+  .exp-header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:0.5rem;flex-wrap:wrap}
+  .exp-title{font-family:'DM Serif Display',serif;font-size:15.5px;font-weight:400;color:var(--navy)}
+  .exp-dates{font-size:12px;color:var(--soft);white-space:nowrap;background:var(--navy-light);padding:3px 10px;border-radius:20px}
+  .exp-company{font-size:13px;color:var(--gold);font-weight:500;margin-bottom:0.75rem;display:flex;align-items:center;gap:5px}
+  .exp-bullets{list-style:none;padding:0}
+  .exp-bullets li{font-size:13.5px;color:var(--muted);padding:3px 0 3px 18px;position:relative;line-height:1.65}
+  .exp-bullets li::before{content:'›';position:absolute;left:2px;color:var(--gold);font-size:16px;line-height:1.4}
+
+  .certs-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .cert-item{background:var(--bg);border:0.5px solid var(--border);border-radius:8px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start}
+  .cert-item i{color:var(--gold);font-size:18px;flex-shrink:0;margin-top:1px}
+  .cert-name{font-size:13px;color:var(--text);font-weight:500;line-height:1.4;margin-bottom:2px}
+  .cert-org{font-size:12px;color:var(--soft)}
+
+  .tools-list{display:flex;flex-wrap:wrap;gap:8px}
+  .tool-tag{background:var(--navy-light);color:var(--navy);border-radius:6px;padding:6px 14px;font-size:13px;font-weight:400}
+
+  .edu-block{background:var(--bg);border:0.5px solid var(--border);border-radius:12px;padding:1.25rem;display:flex;gap:14px;align-items:flex-start}
+  .edu-icon{width:42px;height:42px;border-radius:10px;background:var(--navy-light);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .edu-icon i{color:var(--navy);font-size:20px}
+  .edu-degree{font-weight:500;color:var(--navy);font-size:14.5px;margin-bottom:2px}
+  .edu-school{font-size:13px;color:var(--muted)}
+  .edu-year{font-size:12px;color:var(--soft)}
+
+  .avail-banner{background:var(--navy);border-radius:12px;padding:1.25rem 1.5rem;color:white;display:flex;align-items:center;gap:14px}
+  .avail-dot{width:10px;height:10px;border-radius:50%;background:#4ADE80;flex-shrink:0;box-shadow:0 0 0 3px rgba(74,222,128,0.25)}
+  .avail-text{font-size:14px;color:rgba(255,255,255,0.9)}
+  .avail-text strong{color:white;font-weight:500}
+
+  .footer{background:var(--navy);color:rgba(255,255,255,0.45);text-align:center;padding:1.25rem 2rem;font-size:12px;letter-spacing:0.04em}
+  .footer span{color:var(--gold)}
+
+  @media(max-width:600px){
+    .wrapper{margin:0;border-radius:0;border:none}
+    .hero{padding:2rem 1.25rem 1.75rem}
+    .section{padding:1.5rem 1.25rem}
+    .certs-grid{grid-template-columns:1fr}
+    .hero h1{font-size:1.5rem}
+  }
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <div class="hero">
+    <div class="avatar">LJ</div>
+    <h1>Lovely Joy Ballener <span class="gold-badge">RCE · CPPE</span></h1>
+    <div class="hero-sub">Civil Engineer &nbsp;·&nbsp; Construction Estimator &nbsp;·&nbsp; Quantity Surveyor</div>
+    <div class="pill-row">
+      <span class="pill"><i class="ti ti-map-pin"></i> Pavia, Iloilo, Philippines</span>
+      <span class="pill"><i class="ti ti-briefcase"></i> 4+ years experience</span>
+      <span class="pill"><i class="ti ti-wifi"></i> Available for Remote Work</span>
+      <span class="pill"><i class="ti ti-clock"></i> Open to US Business Hours</span>
+    </div>
+    <div class="contact-row">
+      <div class="contact-item"><i class="ti ti-mail"></i> engrljballener@gmail.com</div>
+      <div class="contact-item"><i class="ti ti-phone"></i> 09674207376</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">About</div>
+    <div class="summary-text">
+      Detail-oriented Civil Engineer with <strong>4+ years</strong> in construction estimating, quantity surveying, and cost engineering. Proven in preparing <strong>Bills of Quantities (BOQs), quantity take-offs, and competitive bids</strong> for residential, commercial, and fit-out projects. Experienced in analyzing architectural and engineering drawings, coordinating with suppliers and subcontractors, and implementing <strong>cost control measures</strong> that deliver positive project financials. Committed to accuracy, deadlines, and clear communication with all project stakeholders.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Core Skills</div>
+    <div class="skills-grid">
+      <div class="skill-chip"><i class="ti ti-calculator"></i> Quantity Take-Offs</div>
+      <div class="skill-chip"><i class="ti ti-file-invoice"></i> BOQ Preparation</div>
+      <div class="skill-chip"><i class="ti ti-clipboard-list"></i> Bid & Proposal Writing</div>
+      <div class="skill-chip"><i class="ti ti-currency-dollar"></i> Cost Estimation</div>
+      <div class="skill-chip"><i class="ti ti-adjustments"></i> Value Engineering</div>
+      <div class="skill-chip"><i class="ti ti-chart-line"></i> Cost Control</div>
+      <div class="skill-chip"><i class="ti ti-users"></i> Subcontractor Coordination</div>
+      <div class="skill-chip"><i class="ti ti-building"></i> Site Supervision</div>
+      <div class="skill-chip"><i class="ti ti-archive"></i> Procurement Support</div>
+      <div class="skill-chip"><i class="ti ti-checklist"></i> Project Documentation</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Software & Tools</div>
+    <div class="tools-list">
+      <span class="tool-tag">Microsoft Excel (Advanced)</span>
+      <span class="tool-tag">Planswift</span>
+      <span class="tool-tag">Bluebeam</span>
+      <span class="tool-tag">AutoCAD</span>
+      <span class="tool-tag">Microsoft Word</span>
+      <span class="tool-tag">PowerPoint</span>
+      <span class="tool-tag">Canva</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Work Experience</div>
+
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-title">Project Engineer / Cost Engineer / Construction Supervisor</div>
+        <div class="exp-dates">Jun 2024 – Present</div>
+      </div>
+      <div class="exp-company"><i class="ti ti-building-skyscraper" style="font-size:13px"></i> J&G Horizon Corp. · Mandurriao, Iloilo</div>
+      <ul class="exp-bullets">
+        <li>Prepare detailed quantity take-offs and cost estimates for biddings, tender submissions, and project requirements.</li>
+        <li>Review architectural and engineering drawings, specifications, and bid documents to develop competitive proposals.</li>
+        <li>Solicit, analyze, and compare supplier and subcontractor quotations to ensure cost competitiveness.</li>
+        <li>Implement cost control measures, achieving positive financial slippage across multiple active projects.</li>
+        <li>Coordinate with clients, government agencies, suppliers, and subcontractors for timely material delivery and compliance.</li>
+        <li>Maintain cost databases and historical pricing records to support future estimating accuracy.</li>
+        <li>Provide value engineering recommendations and cost-saving solutions to optimize project outcomes.</li>
+      </ul>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-title">Project Monitoring Officer</div>
+        <div class="exp-dates">Jan 2021 – Apr 2023</div>
+      </div>
+      <div class="exp-company"><i class="ti ti-building-skyscraper" style="font-size:13px"></i> F. Gurrea Group of Companies · Mandurriao, Iloilo</div>
+      <ul class="exp-bullets">
+        <li>Monitored 10+ concurrent project sites, ensuring documentation, cost records, and progress reports were accurate and updated.</li>
+        <li>Reviewed daily construction reports, tracked material and equipment requirements, and resolved operational concerns.</li>
+        <li>Analyzed project construction factors to support cost planning, procurement, and project control decisions.</li>
+        <li>Conducted site audits and inspections to verify compliance with plans, specifications, and quality standards.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Education</div>
+    <div class="edu-block">
+      <div class="edu-icon"><i class="ti ti-school"></i></div>
+      <div>
+        <div class="edu-degree">Bachelor of Science in Civil Engineering</div>
+        <div class="edu-school">Northern Iloilo State University</div>
+        <div class="edu-year">Graduated 2020</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Licenses & Certifications</div>
+    <div class="certs-grid">
+      <div class="cert-item"><i class="ti ti-award"></i><div><div class="cert-name">Registered Civil Engineer (RCE)</div><div class="cert-org">PRC · November 2023</div></div></div>
+      <div class="cert-item"><i class="ti ti-certificate"></i><div><div class="cert-name">CPPE – Special Exam Passer</div><div class="cert-org">PRC · October 2024</div></div></div>
+      <div class="cert-item"><i class="ti ti-clipboard-check"></i><div><div class="cert-name">Construction Project Management</div><div class="cert-org">MST Connect – PRC CPD · 2022</div></div></div>
+      <div class="cert-item"><i class="ti ti-clipboard-check"></i><div><div class="cert-name">Construction Resource Planning & Management</div><div class="cert-org">MST Connect – PRC CPD · 2025</div></div></div>
+      <div class="cert-item"><i class="ti ti-shield-check"></i><div><div class="cert-name">Safety Officer 1 (BOSH)</div><div class="cert-org">Basic Occupational Safety & Health</div></div></div>
+      <div class="cert-item"><i class="ti ti-table"></i><div><div class="cert-name">Office Productivity: Word & Excel</div><div class="cert-org">F. Gurrea Group · 2022</div></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Availability</div>
+    <div class="avail-banner">
+      <div class="avail-dot"></div>
+      <div class="avail-text"><strong>Open to remote opportunities.</strong> Available for full-time remote roles aligned with U.S., Australian, or Canadian business hours. Ready to contribute to residential, commercial, renovation, or fit-out estimating projects.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Lovely Joy Ballener</span> &nbsp;·&nbsp; Civil Engineer · RCE · CPPE &nbsp;·&nbsp; engrljballener@gmail.com
+  </div>
+
+</div>
+</body>
+</html>
